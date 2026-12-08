@@ -16,4 +16,5 @@ QuantTide Library of Agent Engineering
 | `haystack/README.md` | Haystack | LLM 应用框架调研：RAG 流水线、组件与文档存储，Agent 记忆与检索增强参考 |
 | `vicoa/index.md` | Vicoa | 开源 AI 编排器调研：多智能体并行编排（git worktree 隔离）、统一指挥台、多端协同与通知、BYO-key |
 | `herdr/index.md` | Herdr | 终端智能体运行时调研：server/client 分离、PTY 持久化与跨机 attach、智能体状态识别与等待语义、socket API 与插件（qtcloud-agent 的主要参考框架） |
+| `workbuddy/connector.md` | WorkBuddy 连接器 | 连接器资产包格式：mcp.json / cli.json / token-schema.json / SKILL.md 实测字段、认证三选一、本机落地与信任、OAuth 联调卡点、发布审核链路 |
 | `clean-session-curate/index.md` | Clean Session Curate | 会话脱敏导出调研：目标目录归属可证判定、Capsule 匿名化七项、目标路径残留清扫与 ZIP 打包（session 脱敏，可考虑接入智能体云） |
